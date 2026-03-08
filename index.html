@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Happy Women's Day</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(120deg,#ff9a9e,#fad0c4);
+color:white;
+}
+
+#loading{
+margin-top:200px;
+font-size:35px;
+}
+
+#main{
+display:none;
+margin-top:60px;
+}
+
+.balloon{
+font-size:70px;
+cursor:pointer;
+margin:20px;
+transition:0.3s;
+}
+
+.balloon:hover{
+transform:scale(1.2);
+}
+
+#content{
+display:none;
+background:white;
+color:black;
+width:70%;
+margin:auto;
+padding:30px;
+border-radius:20px;
+margin-top:40px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.photo{
+width:250px;
+height:250px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid pink;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Music -->
+<audio id="bgmusic" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="loading">
+🎁 Loading your surprise...
+</div>
+
+<div id="main">
+
+<h1>Pop the balloons 🎈</h1>
+<h2>For Hemalatha Maa 💖</h2>
+
+<div class="balloon" onclick="showContent(1)">🎈</div>
+<div class="balloon" onclick="showContent(2)">🎈</div>
+<div class="balloon" onclick="showContent(3)">🎈</div>
+<div class="balloon" onclick="showContent(4)">🎈</div>
+
+<div id="content"></div>
+
+</div>
+
+<script>
+
+setTimeout(function(){
+document.getElementById("loading").style.display="none";
+document.getElementById("main").style.display="block";
+},3000);
+
+
+function showContent(n){
+
+document.getElementById("bgmusic").play();
+
+let box=document.getElementById("content");
+
+if(n==1){
+box.innerHTML="<h2>Beautiful Memories ❤️</h2><img src='mom1.jpeg' class='photo'>";
+}
+
+if(n==2){
+box.innerHTML="<h2>Special Moment 💖</h2><img src='mom2.jpeg' class='photo'>";
+}
+
+if(n==3){
+box.innerHTML="<h2>My Inspiration 🌸</h2><img src='mom3.jpeg' class='photo'>";
+}
+
+if(n==4){
+box.innerHTML=`<h2>Happy Women's Day 💐</h2>
+
+<p>
+Hemalatha Maa…!!! ❤️ <br><br>
+
+Happy Women's Day 💐 <br><br>
+
+Vitula mothal ponna irukurathu romba kashtam.  
+Ellarayum pathukanum, ellarukum ellam pannanum. <br><br>
+
+Nee ellathayum romba strong-ah handle panniruka. <br><br>
+
+Namma family oda kashta nerathula  
+nee enga amma kooda strong-ah ninnu support pannathu  
+naanga ellarum pathom. <br><br>
+
+Athukaga un mela enaku romba respect iruku. <br><br>
+
+<b>I LOVE YOU MAA...!!!</b> ❤️ <br><br>
+
+Eppavum happy-ah irunga. <br><br>
+
+🌸 HAPPY WOMEN'S DAY 🌸
+</p>`;
+}
+
+box.style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
